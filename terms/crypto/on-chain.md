@@ -1,0 +1,35 @@
+---
+id: on-chain
+term: On-Chain
+term_fa: آن‌چین
+acronym: ''
+category: crypto
+category_en: Crypto & Digital Assets
+roles:
+- Product
+- Engineering
+- Risk
+sources:
+- imf-digital
+- coinbase
+---
+
+# On-Chain
+
+**Category:** Crypto & Digital Assets
+
+## Definition (EN)
+
+A fundamental architectural entity and specification in distributed cryptographic state machines, consensus protocols, and ledger finality. Defines On-Chain within production workflows, ensuring deterministic state transitions, regulatory adherence, and operational reliability across distributed nodes.
+
+## Definition (FA)
+
+داده یا عملیاتی که مستقیماً روی blockchain ثبت یا اجرا می‌شود.
+
+## Worldwide Production Case
+
+Decentralized blockchain networks (Bitcoin, Ethereum) enforce cryptographic proof-of-work/stake consensus rules, ensuring irreversible ledger state transitions.
+
+## Iran / Regional Case
+
+Iranian digital asset exchanges (Nobitex, Wallex) operate proprietary order matching engines with cold storage wallet isolation and banking gateway settlements.

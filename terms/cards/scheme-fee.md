@@ -1,0 +1,36 @@
+---
+id: scheme-fee
+term: Scheme Fee
+term_fa: کارمزد شبکه کارت
+acronym: ''
+category: cards
+category_en: Cards & Card Processing
+roles:
+- Product
+- Engineering
+- Risk
+sources:
+- visa-dev
+- emvco
+- pci
+---
+
+# Scheme Fee
+
+**Category:** Cards & Card Processing
+
+## Definition (EN)
+
+A fundamental architectural entity and specification in card scheme acquiring, tokenisation, and clearing protocols. Defines Scheme Fee within production workflows, ensuring deterministic state transitions, regulatory adherence, and operational reliability across distributed nodes.
+
+## Definition (FA)
+
+هزینه‌ای که شبکه کارت از اعضا یا پردازشگران بابت استفاده از شبکه می‌گیرد.
+
+## Worldwide Production Case
+
+Visa and Mastercard card networks enforce EMVCo specifications, network tokenisation, and dynamic 3-D Secure 2.2 risk challenges for cross-border acquiring.
+
+## Iran / Regional Case
+
+The Shetab network connects all domestic debit cards using ISO 8583 bitmaps, validating PIN blocks via bank HSMs without international card brand connectivity.

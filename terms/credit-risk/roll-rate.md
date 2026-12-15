@@ -1,0 +1,35 @@
+---
+id: roll-rate
+term: Roll Rate
+term_fa: نرخ انتقال معوقه
+acronym: ''
+category: credit-risk
+category_en: Credit Risk & Decisioning
+roles:
+- Risk
+- Data
+- Product
+sources:
+- cfpb
+- basel
+---
+
+# Roll Rate
+
+**Category:** Credit Risk & Decisioning
+
+## Definition (EN)
+
+A fundamental architectural entity and specification in credit scoring decision trees, expected loss modeling, and default probability engines. Defines Roll Rate within production workflows, ensuring deterministic state transitions, regulatory adherence, and operational reliability across distributed nodes.
+
+## Definition (FA)
+
+درصد حساب‌هایی که از یک bucket معوقه به bucket بدتر یا بهتر حرکت می‌کنند.
+
+## Worldwide Production Case
+
+FICO, Experian, and VantageScore calculate credit risk scores by synthesizing historical repayment behavior, credit utilization ratios, and inquiry frequency.
+
+## Iran / Regional Case
+
+The Iranian Credit Scoring Company (اعتبارسنجی ایرانیان) queries Central Bank loan and bounced check databases to produce national creditworthiness scores.
